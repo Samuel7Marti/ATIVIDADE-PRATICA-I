@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Feed Social</title>
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+
+    <div class="main-container">
+
+        <nav class="sidebar">
+            <a href="#" class="nav-item"> <i class="fas fa-home"></i> <span>Início</span> </a>
+            <a href="#" class="nav-item"> <i class="fas fa-search"></i> <span>Pesquisa</span> </a>
+            <a href="#" class="nav-item"> <i class="fas fa-plus-square"></i> <span>Nova Postagem</span> </a>
+            <a href="#" class="nav-item"> <i class="fas fa-user"></i> <span>Perfil</span> </a>
+        </nav>
+
+        <main class="feed">
+
+            <header class="profile-header">
+                <div class="profile-info">
+                    <img src="./img/loki.png" alt="Foto de Perfil de Loki">
+                    <div class="user-details">
+                        <span class="profile-name">Loki</span>
+                        <span class="profile-username">@godofmischief</span>
+                    </div>
+                </div>
+                <button class="edit-profile-btn">Editar Perfil</button>
+            </header>
+
+            <div class="new-post-box">
+                <img src="./img/loki.png" alt="Sua foto de perfil" class="profile-pic-small">
+                <textarea placeholder="O propósito glorioso é superestimado."></textarea>
+                <button class="post-btn">Postar</button>
+            </div>
+
+            <section class="posts-section">
+
+                <article class="post">
+                    <img src="./img/loki.png" alt="Foto de Perfil de Loki" class="profile-pic-small">
+                    <div class="post-content">
+                        <div class="post-author">
+                            <span class="profile-name">Loki</span>
+                            <span class="profile-username">@godofmischief</span>
+                        </div>
+                        <p class="post-text">Eu sou Loki, de Asgard, e sobre mim recai um glorioso propósito.</p>
+                        <div class="post-actions">
+                            <button class="action-btn like"><i class="far fa-heart"></i> <span>1610</span></button>
+                            <button class="action-btn retweet"><i class="fas fa-retweet"></i> <span>999</span></button>
+                            <button class="action-btn comment"><i class="far fa-comment"></i> <span>2</span></button>
+                        </div>
+
+                        <div class="comments-section">
+                            <div class="comment">
+                                <img src="./img/lokipresidente.png" alt="Foto de Perfil do Loki Presidente" class="profile-pic-comment">
+                                <div class="comment-content">
+                                    <div class="post-author">
+                                        <span class="profile-name">Loki Presidente</span>
+                                        <span class="profile-username">@VoteLoki</span>
+                                    </div>
+                                    <p class="comment-text">Variante patética. Eu deveria ser o único Loki a governar.</p>
+                                </div>
+                            </div>
+                            <div class="comment">
+                                <img src="./img/lokijacare.png" alt="Foto de Perfil do Loki Jacaré" class="profile-pic-comment">
+                                <div class="comment-content">
+                                    <div class="post-author">
+                                        <span class="profile-name">Loki Jacaré</span>
+                                        <span class="profile-username">@AlligatorLoki</span>
+                                    </div>
+                                    <p class="comment-text">Grrrraaaawr.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="post">
+                    <img src="./img/lokipresidente.png" alt="Foto de Perfil de Loki Presidente" class="profile-pic-small">
+                    <div class="post-content">
+                        <div class="post-author">
+                            <span class="profile-name">Loki Presidente</span>
+                            <span class="profile-username">@VoteLoki</span>
+                        </div>
+                        <p class="post-text">Um voto em mim é um voto em você mesmo! Não confie nas outras variantes.</p>
+                        <div class="post-actions">
+                            <button class="action-btn like"><i class="far fa-heart"></i> <span>2024</span></button>
+                            <button class="action-btn retweet"><i class="fas fa-retweet"></i> <span>13</span></button>
+                            <button class="action-btn comment"><i class="far fa-comment"></i> <span>1</span></button>
+                        </div>
+                        
+                        <div class="comments-section">
+                             <div class="comment">
+                                <img src="./img/lokijacare.png" alt="Foto de Perfil do Loki Jacaré" class="profile-pic-comment">
+                                <div class="comment-content">
+                                    <div class="post-author">
+                                        <span class="profile-name">Loki Jacaré</span>
+                                        <span class="profile-username">@AlligatorLoki</span>
+                                    </div>
+                                    <p class="comment-text">Hssssss.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+            </section>
+        </main>
+
+    </div>
+
+</body>
+</html>
